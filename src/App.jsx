@@ -41,6 +41,7 @@ function App() {
           selectedFriend={selectedFriend}
           setSelectedFriend={setSelectedFriend}
           setFriendList={setFriendList}
+          key={selectedFriend.id}
         />
       )}
     </div>
